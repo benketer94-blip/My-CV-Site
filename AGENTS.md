@@ -1,0 +1,3 @@
+- 3D chrome ball uses plain three.js loaded via dynamic import inside useEffect (SSR-safe, no r3f).
+- Tech logos come from the simple-icons package, rendered as embossed SVG on chrome spheres.
+- All flat .sphere elements use a static PNG rendered once by three.js (chrome-sprite.ts -> --sphere-img CSS var) so they match the 3D profile ball.
