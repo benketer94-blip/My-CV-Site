@@ -140,7 +140,7 @@ function Index() {
         </Tile>
 
         <Tile label="Languages" animationIndex={8} className="md:col-span-2">
-          {[["English", "Native", "100%"], ["Portuguese", "B1", "55%"]].map(([n, l, w]) => (
+          {[["English", "Native", "100%"], ["Portuguese", "A2", "55%"]].map(([n, l, w]) => (
             <div key={n} className="mb-4 last:mb-0">
               <div className="flex justify-between text-sm"><span className="font-medium">{n}</span><span className="text-muted-foreground">{l}</span></div>
               <div className="mt-2 h-2.5 rounded-full bg-secondary"><div className="h-full rounded-full bg-linear-to-b from-chrome-mid to-chrome-lo" style={{ width: w }} /></div>
